@@ -166,7 +166,7 @@ services:
       - main
 
   grafana-loki-gateway:
-    image: nginx:1.31.11@sha256:2170d9f5a3a9cf922bf9cf02f3fb5581343b331448594dbc305e0fa73dc10458
+    image: nginx:1.31.11@sha256:0a5607714d7a6d59ae5bd5fed951d93c0c2f5ceb22f33a3881b45f9583185d02
     container_name: grafana-loki-gateway
     restart: unless-stopped
     depends_on:
