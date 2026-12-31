@@ -240,7 +240,7 @@ services:
         EOF
         /docker-entrypoint.sh nginx -g "daemon off;"
     ports:
-      - "3100:3100"    
+      - "3100:3100"
     logging:
       driver: "json-file"
       options:
@@ -257,8 +257,6 @@ services:
   grafana-alloy:
     image: grafana/alloy:v1.23.0@sha256:b209f37fad4426ba7ce4bc9911a5b4db3d369502543558845c7d3699fd48fb74
     container_name: grafana-alloy
-    security_opt:
-      - seccomp=unconfined
     restart: unless-stopped
     volumes:
       - /opt/docker/grafana/alloy-local-config.yaml:/etc/alloy/config.alloy:ro
